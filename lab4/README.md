@@ -19,3 +19,5 @@ I held arrivals at five-minute intervals, used six forklift minutes for storage 
 | 2 | 26 | 10 | 91.4% | 11 min |
 
 [Run the experiment](https://vviletta1.github.io/itai4371-digital-twin-portfolio/lab4/) · [Model source](model.js)
+
+Verified browser captures: [five-forklift run](run-5.jpg) · [two-forklift run](run-2.jpg)
