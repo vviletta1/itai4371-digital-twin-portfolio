@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Pump room checkpoint</title><style>body{font:18px/1.5 system-ui;color:#153647;max-width:44rem;margin:7vh auto;padding:1rem}output{display:block;background:#e5f4ef;margin:1rem 0;padding:1rem}select,button{font:inherit}</style><h1>Water intake pump room</h1><p>One cubic meter arrives every five minutes, starting at minute zero. One pump serves batches in arrival order. The clock stops at minute 120.</p><label>Pump time per batch <select id="service"><option value="4">4 minutes</option><option value="8">8 minutes</option></select></label> <button id="run">Run 120 minutes</button><output id="out" aria-live="polite"></output><script>
+function run(){
+ const service=Number(document.querySelector('#service').value), horizon=120;
+ let available=0, finished=0, totalTransit=0, busy=0, queueArea=0;
+ for(let arrival=0;arrival<=horizon;arrival+=5){
+   const start=Math.max(available,arrival), end=start+service;
+   queueArea+=Math.min(start,horizon)-arrival;
+   busy+=Math.max(0,Math.min(end,horizon)-Math.min(start,horizon));
+   if(end<=horizon){finished++;totalTransit+=end-arrival;}
+   available=end;
+ }
+ document.querySelector('#out').textContent=finished+' batches completed · '+(queueArea/horizon).toFixed(2)+' batches waiting on average · '+(100*busy/horizon).toFixed(1)+'% utilization · '+(totalTransit/finished).toFixed(1)+' min average transit for finished batches.';
+}
+document.querySelector('#run').addEventListener('click',run);run();
+</script></html>

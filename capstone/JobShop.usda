@@ -1,0 +1,145 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+    defaultPrim = "JobShop"
+)
+def Xform "JobShop"
+{
+    def Cube "Floor"
+    {
+        double size = 1
+        double3 xformOp:translate = (0.0, 0.0, -0.1)
+        double3 xformOp:scale = (12.0, 8.0, 0.2)
+        color3f[] primvars:displayColor = [(0.56, 0.62, 0.64)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ReceivingDock"
+    {
+        double size = 1
+        double3 xformOp:translate = (-4.0, -2.0, 0.05)
+        double3 xformOp:scale = (2.0, 2.0, 0.1)
+        color3f[] primvars:displayColor = [(0.15, 0.55, 0.65)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "ForkliftParking"
+    {
+        double size = 1
+        double3 xformOp:translate = (4.0, 2.0, 0.05)
+        double3 xformOp:scale = (2.0, 2.0, 0.1)
+        color3f[] primvars:displayColor = [(0.94, 0.58, 0.15)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackLFront"
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.9, -2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackLBack"
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.9, 2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackRFront"
+    {
+        double size = 1
+        double3 xformOp:translate = (-0.9, -2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackRBack"
+    {
+        double size = 1
+        double3 xformOp:translate = (-0.9, 2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackShelf1"
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.4, 0.0, 0.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackShelf2"
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.4, 0.0, 1.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "WestRackShelf3"
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.4, 0.0, 2.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackLFront"
+    {
+        double size = 1
+        double3 xformOp:translate = (0.9, -2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackLBack"
+    {
+        double size = 1
+        double3 xformOp:translate = (0.9, 2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackRFront"
+    {
+        double size = 1
+        double3 xformOp:translate = (1.9, -2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackRBack"
+    {
+        double size = 1
+        double3 xformOp:translate = (1.9, 2.0, 1.25)
+        double3 xformOp:scale = (0.1, 0.1, 2.5)
+        color3f[] primvars:displayColor = [(0.15, 0.26, 0.4)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackShelf1"
+    {
+        double size = 1
+        double3 xformOp:translate = (1.4, 0.0, 0.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackShelf2"
+    {
+        double size = 1
+        double3 xformOp:translate = (1.4, 0.0, 1.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "EastRackShelf3"
+    {
+        double size = 1
+        double3 xformOp:translate = (1.4, 0.0, 2.35)
+        double3 xformOp:scale = (1.1, 4.1, 0.12)
+        color3f[] primvars:displayColor = [(0.26, 0.42, 0.58)]
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}

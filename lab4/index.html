@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Pallet flow experiment</title>
+<style>body{font:18px/1.55 system-ui;max-width:46rem;margin:8vh auto;padding:1.5rem;color:#16343e}button,select{font:inherit;padding:.3rem}output{display:block;padding:1rem;background:#eef5f3;margin-top:1rem}</style>
+<h1>Pallet flow experiment</h1><p>A 180-minute teaching model. One pallet arrives every five minutes. Storing it takes six forklift minutes. After twenty minutes on the rack, retrieval takes five forklift minutes. These are illustrative assumptions.</p>
+<label>Available forklifts <select id="count"><option>5</option><option>2</option></select></label> <button id="run">Run experiment</button><output id="results" aria-live="polite"></output><script src="model.js"></script><script>
+function show(){const r=runShop(Number(document.querySelector('#count').value));document.querySelector('#results').textContent=r.finished+' finished / '+r.arrivals+' arrivals. '+r.inProcess+' still in process. Fleet utilization: '+r.utilization+'%. Longest observed wait for a forklift: '+r.maxWait+' minutes.'}
+document.querySelector('#run').addEventListener('click',show);show();
+</script></html>

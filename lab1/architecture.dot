@@ -1,0 +1,10 @@
+digraph pump {
+ graph [bgcolor="white",pad=".28",rankdir=TB,nodesep=".5",ranksep=".42"];
+ node [shape=box,style="rounded,filled",fillcolor="#edf5f4",color="#3e726d",fontname="Helvetica",margin=".22,.13"];
+ edge [fontname="Helvetica",fontsize=10,color="#375662"];
+ asset [label="1   Physical asset\nIntake pump, motor and pipes"];
+ sensor [label="2   Sensors\nOutlet flow, pressure and motor speed"];
+ gateway [label="3   Gateway\nCheck units, timestamps and device ID"];
+ twin [label="4   Virtual model\nEstimate queue and transit time"];
+ human [label="5   Operator feedback\nVerify the local gauge; inspect the pump"];
+ asset->sensor->gateway->twin->human; human->asset [label="  operator-approved action",constraint=false];}
